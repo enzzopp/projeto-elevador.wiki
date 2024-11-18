@@ -30,7 +30,7 @@
 </tr>
 
 <tr>
-<td>Customizar Gestão dos Elevadores</td><td>UC_06</td><td>RF02, RF03, RF04</td>
+<td>Customizar Gestão dos Elevadores</td><td>UC_06</td><td>RF01, RF02, RF03, RF04</td>
 </tr>
 
 </table>
