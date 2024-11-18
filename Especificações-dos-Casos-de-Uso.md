@@ -122,11 +122,11 @@
 </tr>
 <tr>
     <td>Função</td>
-    <td>Permitir que os usuários chamem e utilizem os elevadores.</td>
+    <td>Permitir que os usuários ou passageiros chamem e utilizem os elevadores.</td>
 </tr>
 <tr>
     <td>Atores</td>
-    <td>Usuário, Sistema</td>
+    <td>Usuário, Passageiro, Sistema</td>
 </tr>
 <tr>
     <td>Pré-Condição</td>
@@ -134,14 +134,14 @@
 </tr>
 <tr>
     <td>Pós-Condição</td>
-    <td>O elevador realiza o transporte do usuário até o destino solicitado.</td>
+    <td>O elevador realiza o transporte do passageiro até o destino solicitado.</td>
 </tr>
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O usuário chama o elevador através da botoeira externa;<br>
+        1. O usuário/passageiro chama o elevador através da botoeira externa;<br>
         2. O sistema registra a chamada e envia o elevador disponível;<br>
-        3. O usuário entra no elevador e seleciona o andar desejado;<br>
+        3. O usuário/passageiro entra no elevador e seleciona o andar desejado;<br>
         4. O sistema registra o andar selecionado e direciona o elevador para o destino;<br>
         5. O elevador chega ao andar solicitado, e o sistema registra a operação como concluída.
     </td>
