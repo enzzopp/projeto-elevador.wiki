@@ -53,10 +53,10 @@
 <td><b>RF14</b></td> <td>O usuário master deve gerenciar outros usuários, incluindo criação, edição, remoção e definição de níveis de autorização.</td>
 </tr>
 <tr>
-<td><b>RF16</b></td> <td>O sistema deve ser compatível com sistemas de câmeras existentes para integração com reconhecimento facial.</td>
+<td><b>RF15</b></td> <td>O sistema deve ser compatível com sistemas de câmeras existentes para integração com reconhecimento facial.</td>
 </tr>
 <tr>
-<td><b>RF15</b></td> <td>Os logs de ações do sistema devem ser exportáveis em formatos padrão, como CSV e PDF, para auditorias externas.</td>
+<td><b>RF16</b></td> <td>Os logs de ações do sistema devem ser exportáveis em formatos padrão, como CSV e PDF, para auditorias externas.</td>
 </tr>
 </table>
 
