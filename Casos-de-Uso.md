@@ -10,19 +10,27 @@
 </tr>
 
 <tr>
-<td>Gerenciar Sistema Central de Controle</td><td>UC_01</td><td>RF01, RF02, RF03, RF05, RF06, RF13, RF14</td>
+<td>Cadastrar Usuários</td><td>UC_01</td><td>RF014</td>
 </tr>
 
 <tr>
-<td>Configurar Operação dos Elevadores</td><td>UC_02</td><td>RF02, RF04, RF07, RF08, RF09</td>
+<td>Logar Usuário</td><td>UC_02</td><td>RF013</td>
 </tr>
 
 <tr>
-<td>Realizar Operações de Emergência</td><td>UC_03</td><td>RF11, RF12</td>
+<td>Operar Elevadores</td><td>UC_03</td><td>RF07</td>
 </tr>
 
 <tr>
-<td>Monitorar e Gerenciar Uso dos Elevadores</td><td>UC_04</td><td>RF08, RF09, RF10</td>
+<td>Monitorar Status Elevadores</td><td>UC_04</td><td>RF05, RF06, RF08, RF09, RF10</td>
+</tr>
+
+<tr>
+<td>Realizar Operações de Emergência</td><td>UC_05</td><td>RF10, RF11, RF12</td>
+</tr>
+
+<tr>
+<td>Customizar Gestão dos Elevadores</td><td>UC_06</td><td>RF02, RF03, RF04</td>
 </tr>
 
 </table>
