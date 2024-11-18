@@ -3,7 +3,7 @@
 ### Gestão e Controle de Elevadores
 <table>
 <tr>
-<td><b>RF01</b></td> <td>O sistema deve permitir que todos os elevadores sejam controlados a partir de uma Sala de Comando centralizada.</td>
+<td><b>RF01</b></td> <td>O sistema deve permitir que todos os elevadores só sejam controlados a partir de uma Sala de Comando centralizada.</td>
 </tr>
 <tr>
 <td><b>RF02</b></td> <td>O sistema deve permitir configurar a quantidade de elevadores para cada unidade da rede de hotéis.</td>
