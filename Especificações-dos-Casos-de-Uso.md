@@ -180,7 +180,7 @@
 </tr>
 <tr>
     <td>Atores</td>
-    <td>Administrador, Sistema</td>
+    <td>Usuário, Sistema</td>
 </tr>
 <tr>
     <td>Pré-Condição</td>
@@ -193,7 +193,7 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O administrador acessa a funcionalidade de monitoramento;<br>
+        1. O usuário acessa a funcionalidade de monitoramento;<br>
         2. O sistema exibe informações como andar atual, direção (subindo/descendo) e andares agendados;<br>
         3. O sistema atualiza o status em tempo real.
     </td>
@@ -203,7 +203,7 @@
     <td>
         <b>A1: Erro de sincronização</b><br>
         3. O sistema falha em atualizar o status de um elevador;<br>
-        4. O sistema exibe uma notificação de erro ao administrador.<br>
+        4. O sistema exibe uma notificação de erro ao usuário.<br>
     </td>
 </tr>
 <tr>
@@ -211,7 +211,7 @@
     <td>
         <b>E1: Falha técnica</b><br>
         3. O sistema perde conexão com os elevadores;<br>
-        4. O sistema exibe uma mensagem de erro ao administrador e tenta reconectar.<br>
+        4. O sistema exibe uma mensagem de erro ao usuário e tenta reconectar.<br>
     </td>
 </tr>
 </table>
@@ -232,11 +232,11 @@
 </tr>
 <tr>
     <td>Atores</td>
-    <td>Administrador, Sistema</td>
+    <td>Sensores, Sistema</td>
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>Uma situação de emergência deve estar detectada ou sinalizada no sistema.</td>
+    <td>Uma situação de emergência deve estar detectada ou sinalizada no sistema pelo sensor.</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
@@ -245,7 +245,7 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O sistema detecta uma situação de emergência ou recebe um sinal manual;<br>
+        1. O sistema detecta um sinal de emergência gerado por um dos sensores;<br>
         2. O sistema executa os protocolos de emergência apropriados:<br>
            - Para incêndio: leva os elevadores ao térreo e abre as portas automaticamente;<br>
            - Para outras emergências: para no andar mais próximo e abre as portas.<br>
@@ -257,7 +257,7 @@
     <td>
         <b>A1: Falha no protocolo</b><br>
         3. O sistema não consegue executar completamente o protocolo de emergência;<br>
-        4. O sistema notifica o administrador para intervenção manual.<br>
+        4. O sistema notifica o usuáriopara intervenção manual.<br>
     </td>
 </tr>
 <tr>
@@ -286,11 +286,11 @@
 </tr>
 <tr>
     <td>Atores</td>
-    <td>Administrador, Sistema</td>
+    <td>Usuário, Sistema</td>
 </tr>
 <tr>
     <td>Pré-Condição</td>
-    <td>O administrador deve estar autenticado no sistema.</td>
+    <td>O Usuário deve estar autenticado no sistema.</td>
 </tr>
 <tr>
     <td>Pós-Condição</td>
@@ -299,9 +299,9 @@
 <tr>
     <td>Fluxo Principal</td>
     <td>
-        1. O administrador acessa a funcionalidade de customização;<br>
+        1. O usuário acessa a funcionalidade de customização;<br>
         2. O sistema exibe as opções disponíveis (configuração de quantidade de elevadores, divisão de serviços, andares VIP, etc.);<br>
-        3. O administrador seleciona e configura as opções desejadas;<br>
+        3. O usuário seleciona e configura as opções desejadas;<br>
         4. O sistema valida as configurações e salva as alterações;<br>
         5. O sistema aplica as configurações aos elevadores.
     </td>
@@ -311,7 +311,7 @@
     <td>
         <b>A1: Configuração inválida</b><br>
         4. O sistema detecta configurações inconsistentes ou inválidas;<br>
-        5. O sistema notifica o administrador e solicita correções.<br>
+        5. O sistema notifica o usuárioe solicita correções.<br>
     </td>
 </tr>
 <tr>
