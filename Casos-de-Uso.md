@@ -14,7 +14,7 @@
 </tr>
 
 <tr>
-<td>Logar Usuário</td><td>UC_02</td><td>RF013</td>
+<td>Logar Usuário</td><td>UC_02</td><td>RF05, RF013</td>
 </tr>
 
 <tr>
@@ -22,7 +22,7 @@
 </tr>
 
 <tr>
-<td>Monitorar Status Elevadores</td><td>UC_04</td><td>RF05, RF06, RF08, RF09, RF10</td>
+<td>Monitorar Status Elevadores</td><td>UC_04</td><td> RF06, RF08, RF09, RF10</td>
 </tr>
 
 <tr>
