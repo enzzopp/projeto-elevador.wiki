@@ -14,7 +14,7 @@
 </tr>
 
 <tr>
-<td>Logar Usuário</td><td>UC_02</td><td>RF05, RF013</td>
+<td>Logar Usuário</td><td>UC_02</td><td>RF013</td>
 </tr>
 
 <tr>
