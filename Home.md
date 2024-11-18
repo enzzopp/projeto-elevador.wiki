@@ -1,72 +1,47 @@
-# Requisitos Funcionais
+<h1 align="center">Projeto Modelagem de Software - <a href="" target="blank">Sistema de Controle de Elevadores</a></h1>
 
-### Gestão e Controle de Elevadores
-<table>
-<tr>
-<td><b>RF01</b></td> <td>O sistema deve permitir que todos os elevadores só sejam controlados a partir de uma Sala de Comando centralizada.</td>
-</tr>
-<tr>
-<td><b>RF02</b></td> <td>O sistema deve permitir configurar a quantidade de elevadores para cada unidade da rede de hotéis.</td>
-</tr>
-<tr>
-<td><b>RF03</b></td> <td>O sistema deve permitir configurar a divisão de serviços para unidades com mais de 20 andares.</td>
-</tr>
-<tr>
-<td><b>RF04</b></td> <td>O sistema deve permitir configurar andares VIP com acesso exclusivo por reconhecimento facial.</td>
-</tr>
-<tr>
-<td><b>RF05</b></td> <td>O sistema deve registrar todas as ações realizadas em logs auditáveis.</td>
-</tr>
-<tr>
-<td><b>RF06</b></td> <td>O sistema deve exibir a data e hora do último login dos usuários autorizados.</td>
-</tr>
-</table>
+## 📜 Sobre o Projeto
 
-### Operação dos Elevadores
-<table>
-<tr>
-<td><b>RF07</b></td> <td>O sistema deve permitir que os usuários chamem os elevadores através de botoeiras externas.</td>
-</tr>
-<tr>
-<td><b>RF08</b></td> <td>O display interno do elevador deve indicar o andar atual e os próximos andares onde o elevador vai parar.</td>
-</tr>
-<tr>
-<td><b>RF09</b></td> <td>O lado externo de cada elevador deve possuir um indicador de sentido (subindo ou descendo) e do andar atual.</td>
-</tr>
-<tr>
-<td><b>RF10</b></td> <td>O sistema deve detectar situações em que a carga máxima de um elevador foi excedida, emitindo um aviso e parando o elevador até a regularização.</td>
-</tr>
-<tr>
-<td><b>RF11</b></td> <td>Em caso de incêndio, todos os elevadores devem se dirigir ao térreo e abrir as portas automaticamente.</td>
-</tr>
-<tr>
-<td><b>RF12</b></td> <td>Em outras emergências, os elevadores devem se dirigir ao andar mais próximo, abrir as portas para evacuação e permanecer inoperantes após a evacuação.</td>
-</tr>
-</table>
+O **Sistema de Controle de Elevadores** é um **protótipo** (não implementado) desenvolvido para a disciplina de Modelagem de Software. Este projeto visa fornecer um sistema eficiente e seguro para a gestão centralizada de elevadores em redes de hotéis, contemplando funções de controle, segurança, e configuração personalizável.
 
-### Gestão de Usuários
-<table>
-<tr>
-<td><b>RF13</b></td> <td>O sistema deve permitir o login individualizado de usuários com autenticação por login e senha.</td>
-</tr>
-<tr>
-<td><b>RF14</b></td> <td>O usuário master deve gerenciar outros usuários, incluindo criação, edição, remoção e definição de níveis de autorização.</td>
-</tr>
-</table>
+### Funcionalidades
 
-# Requisitos Não Funcionais
+- 🛠 **Controle Centralizado**: Gerencie os elevadores de diferentes unidades diretamente da Sala de Comando.
+- 🏢 **Configuração Personalizável**: Configure a quantidade de elevadores e a divisão de serviços por andares.
+- 🎥 **Segurança Avançada**: Andares VIP com acesso por reconhecimento facial.
+- 🔄 **Logs Auditáveis**: Registro detalhado de todas as ações executadas no sistema.
+- 🚨 **Resposta a Emergências**: Ações automáticas para situações de incêndio ou outras emergências.
+- 📊 **Indicadores Visuais**: Displays internos e externos com informações sobre o status do elevador.
+
+### Colaboradores
+
+Agradecemos às seguintes pessoas que trabalharam neste projeto:
 
 <table>
-<tr>
-<td><b>RNF01</b></td> <td>O sistema deve garantir a autenticação segura dos usuários através de métodos robustos de proteção de dados.</td>
-</tr>
-<tr>
-<td><b>RNF02</b></td> <td>O sistema deve ser escalável para atender a redes de hotéis com diferentes tamanhos e configurações de elevadores.</td>
-</tr>
-<tr>
-<td><b>RNF03</b></td> <td>O sistema deve oferecer alta disponibilidade, operando 24/7 sem interrupções.</td>
-</tr>
-<tr>
-<td><b>RNF04</b></td> <td>O sistema deve responder em tempo real para chamadas de elevadores e ações de emergência.</td>
-</tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/enzzopp">
+        <img src="https://avatars.githubusercontent.com/u/91479667?v=4" width="100px;"/><br>
+        <sub>
+          <b>Enzo Porfirio</b>
+        </sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/gabrieldestro56">
+        <img src="https://avatars.githubusercontent.com/u/77218433?v=4" width="100px;"/><br>
+        <sub>
+          <b>Gabriel Destro</b>
+        </sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/nath88d">
+        <img src="https://avatars.githubusercontent.com/u/104024701?v=4" width="100px;"/><br>
+        <sub>
+          <b>Nathan Dantas</b>
+        </sub>
+      </a>
+    </td>
+  </tr>
 </table>
