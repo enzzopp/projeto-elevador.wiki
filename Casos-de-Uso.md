@@ -1,6 +1,6 @@
 # **Diagrama**
 
-<img src="https://github.com/user-attachments/assets/elevators-uml-diagram" width="700">
+<img src="https://github.com/user-attachments/assets/4d54e90c-4651-45ea-aed5-4ad9cc3720af" width="700">
 
 # **Tabela de Associação**
 
