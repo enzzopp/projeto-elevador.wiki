@@ -10,7 +10,7 @@
 </tr>
 
 <tr>
-<td>Cadastrar Usuários</td><td>UC_01</td><td>RF014</td>
+<td>Gerenciar Usuários</td><td>UC_01</td><td>RF014</td>
 </tr>
 
 <tr>
