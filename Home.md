@@ -52,6 +52,7 @@
 <tr>
 <td><b>RF14</b></td> <td>O usuário master deve gerenciar outros usuários, incluindo criação, edição, remoção e definição de níveis de autorização.</td>
 </tr>
+</table>
 
 # Requisitos Não Funcionais
 
